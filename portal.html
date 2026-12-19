@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Patient portal: manage your medical profile, history, documents, appointments and orders.">
+  <meta name="robots" content="noindex">
+  <title>Patient Portal | Dr. [Name] Clinic</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/ar.css">
+  <link rel="stylesheet" href="css/portal.css">
+  <link rel="stylesheet" href="css/vendor/fontawesome.min.css">
+</head>
+<body class="portal-body">
+  <a class="skip-link" href="#main" data-en="Skip to content" data-ar="انتقل إلى المحتوى">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">+</span><span data-en="Patient Portal" data-ar="بوابة المريض">Patient Portal</span></a>
+      <div class="portal-header-actions">
+        <div class="language-switch" aria-label="Language"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="ar" aria-pressed="false">عربي</button></div>
+        <button class="button button-secondary portal-signout" type="button" data-signout hidden data-en="Sign out" data-ar="تسجيل الخروج">Sign out</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero portal-hero">
+      <div class="container">
+        <h1 data-en="Your health, in your hands" data-ar="صحتك بين يديك">Your health, in your hands</h1>
+        <p data-en="Sign in with your mobile number to manage your medical profile, history and appointments." data-ar="سجّل الدخول برقم هاتفك لإدارة ملفك الطبي وتاريخك الصحي ومواعيدك.">Sign in with your mobile number to manage your medical profile, history and appointments.</p>
+      </div>
+    </section>
+
+    <section class="section" data-portal-auth>
+      <div class="container portal-auth-wrap">
+        <div class="portal-card portal-auth-card">
+          <div class="portal-tabs" role="tablist" aria-label="Sign in or create account">
+            <button type="button" class="portal-tab is-active" role="tab" aria-selected="true" data-auth-tab="signin" data-en="Sign in" data-ar="تسجيل الدخول">Sign in</button>
+            <button type="button" class="portal-tab" role="tab" aria-selected="false" data-auth-tab="signup" data-en="Create account" data-ar="إنشاء حساب">Create account</button>
+          </div>
+          <form class="contact-form portal-form" data-auth-form data-mode="signin">
+            <label><span data-en="Mobile number" data-ar="رقم الهاتف">Mobile number</span> <span class="field-required">*</span>
+              <input type="tel" name="phone" autocomplete="tel" required inputmode="tel" placeholder="+965 5123 4567">
+            </label>
+            <div data-account-type-group hidden>
+              <label class="portal-radio-row"><input type="radio" name="account-type" value="patient" checked> <span data-en="I am a patient" data-ar="أنا مريض">I am a patient</span></label>
+              <label class="portal-radio-row"><input type="radio" name="account-type" value="doctor"> <span data-en="I am a doctor" data-ar="أنا طبيب">I am a doctor</span></label>
+            </div>
+            <label data-doctor-name-field hidden><span data-en="Your full name" data-ar="اسمك الكامل">Your full name</span>
+              <input type="text" name="doctor-name" autocomplete="name">
+            </label>
+            <label data-doctor-specialty-field hidden><span data-en="Specialty" data-ar="التخصص">Specialty</span>
+              <input type="text" name="doctor-specialty" autocomplete="organization-title">
+            </label>
+            <label data-doctor-reg-field hidden><span data-en="Medical registration number" data-ar="رقم الترخيص الطبي">Medical registration number</span>
+              <input type="text" name="doctor-registration" autocomplete="off">
+            </label>
+            <label><span data-en="Password" data-ar="كلمة المرور">Password</span> <span class="field-required">*</span>
+              <input type="password" name="password" autocomplete="current-password" required minlength="8">
+            </label>
+            <div data-confirm-group hidden>
+              <label><span data-en="Confirm password" data-ar="تأكيد كلمة المرور">Confirm password</span> <span class="field-required">*</span>
+                <input type="password" name="confirm-password" autocomplete="new-password" minlength="8">
+              </label>
+            </div>
+            <p class="portal-error" data-auth-error role="alert" hidden></p>
+            <button class="button button-primary" type="submit" data-auth-submit data-en="Sign in" data-ar="تسجيل الدخول">Sign in</button>
+            <p class="portal-privacy-note" data-en="Your medical information is private and encrypted in transit. Only you, and doctors you explicitly allow, can see it." data-ar="معلوماتك الطبية خاصة ومشفرة أثناء النقل. أنت فقط، والأطباء الذين تسمح لهم صراحةً، يمكنهم رؤيتها.">Your medical information is private and encrypted in transit. Only you, and doctors you explicitly allow, can see it.</p>
+          </form>
+        </div>
+        <aside class="portal-auth-aside">
+          <div class="info-card"><h3><i class="fa-solid fa-file-medical" aria-hidden="true"></i> <span data-en="One health record" data-ar="سجل صحي واحد">One health record</span></h3><p data-en="Medications, conditions, lab results and visits to other doctors, all in one place." data-ar="الأدوية والحالات ونتائج المختبر وزيارات الأطباء الآخرين، كلها في مكان واحد.">Medications, conditions, lab results and visits to other doctors, all in one place.</p></div>
+          <div class="info-card"><h3><i class="fa-solid fa-user-shield" aria-hidden="true"></i> <span data-en="You control sharing" data-ar="أنت تتحكم بالمشاركة">You control sharing</span></h3><p data-en="Allow a doctor to view your record for as long as you want, and revoke access any time." data-ar="اسمح لطبيب بعرض سجلك طالما تريد، وألغِ الوصول في أي وقت.">Allow a doctor to view your record for as long as you want, and revoke access any time.</p></div>
+          <div class="info-card"><h3><i class="fa-solid fa-credit-card" aria-hidden="true"></i> <span data-en="Book and pay online" data-ar="احجز وادفع أونلاين">Book and pay online</span></h3><p data-en="Request appointments and pay securely through myFatoorah." data-ar="اطلب مواعيدك وادفع بأمان عبر ماي فاتورة.">Request appointments and pay securely through myFatoorah.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" data-portal-dashboard hidden>
+      <div class="container">
+        <div class="portal-welcome">
+          <div>
+            <h2 data-welcome-heading data-en="Welcome" data-ar="أهلاً بك">Welcome</h2>
+            <p class="portal-welcome-sub" data-portal-role data-en="Patient dashboard" data-ar="لوحة المريض">Patient dashboard</p>
+          </div>
+        </div>
+        <nav class="portal-nav" aria-label="Portal sections">
+          <button type="button" class="portal-nav-link is-active" data-panel-link="profile" data-en="My profile" data-ar="ملفي الشخصي">My profile</button>
+          <button type="button" class="portal-nav-link" data-panel-link="history" data-en="Medical history" data-ar="التاريخ الطبي">Medical history</button>
+          <button type="button" class="portal-nav-link" data-panel-link="documents" data-en="Documents" data-ar="المستندات">Documents</button>
+          <button type="button" class="portal-nav-link" data-panel-link="sharing" data-en="Sharing" data-ar="المشاركة">Sharing</button>
+          <button type="button" class="portal-nav-link" data-panel-link="appointments" data-en="Appointments" data-ar="المواعيد">Appointments</button>
+          <button type="button" class="portal-nav-link" data-panel-link="orders" data-en="Orders" data-ar="الطلبات">Orders</button>
+        </nav>
+
+        <div class="portal-status" data-portal-status role="status" hidden></div>
+
+        <section class="portal-panel" data-panel="profile" aria-labelledby="profile-heading">
+          <h3 id="profile-heading" data-en="My medical profile" data-ar="ملفي الطبي">My medical profile</h3>
+          <form class="contact-form portal-form" data-profile-form>
+            <label><span data-en="Full name" data-ar="الاسم الكامل">Full name</span><input type="text" name="full_name" autocomplete="name"></label>
+            <label><span data-en="Mobile number" data-ar="رقم الهاتف">Mobile number</span><input type="tel" name="mobile_number" autocomplete="tel"></label>
+            <label><span data-en="National ID / Civil ID" data-ar="الرقم المدني">National ID / Civil ID</span><input type="text" name="national_id" autocomplete="off"></label>
+            <label><span data-en="Date of birth" data-ar="تاريخ الميلاد">Date of birth</span><input type="date" name="date_of_birth"></label>
+            <label><span data-en="Gender" data-ar="الجنس">Gender</span>
+              <select name="gender">
+                <option value="" data-en="Prefer not to say" data-ar="أفضل عدم الذكر">Prefer not to say</option>
+                <option value="male" data-en="Male" data-ar="ذكر">Male</option>
+                <option value="female" data-en="Female" data-ar="أنثى">Female</option>
+              </select>
+            </label>
+            <label><span data-en="Blood type" data-ar="فصيلة الدم">Blood type</span>
+              <select name="blood_type">
+                <option value="" data-en="Unknown" data-ar="غير معروف">Unknown</option>
+                <option value="A+">A+</option><option value="A-">A-</option><option value="B+">B+</option><option value="B-">B-</option>
+                <option value="AB+">AB+</option><option value="AB-">AB-</option><option value="O+">O+</option><option value="O-">O-</option>
+              </select>
+            </label>
+            <label class="field-wide"><span data-en="Allergies" data-ar="الحساسية">Allergies</span><textarea name="allergies" maxlength="600" data-en-ph="e.g. Penicillin, peanuts…" data-ar-ph="مثال: البنسلين، الفول السوداني…" placeholder="e.g. Penicillin, peanuts…"></textarea></label>
+            <label class="field-wide"><span data-en="Chronic conditions" data-ar="الأمراض المزمنة">Chronic conditions</span><textarea name="chronic_conditions" maxlength="600" placeholder="e.g. Diabetes, hypertension…"></textarea></label>
+            <label><span data-en="Emergency contact name" data-ar="اسم جهة اتصال الطوارئ">Emergency contact name</span><input type="text" name="emergency_contact_name" autocomplete="off"></label>
+            <label><span data-en="Emergency contact phone" data-ar="هاتف الطوارئ">Emergency contact phone</span><input type="tel" name="emergency_contact_phone" autocomplete="off"></label>
+            <button class="button button-primary" type="submit" data-en="Save profile" data-ar="حفظ الملف">Save profile</button>
+          </form>
+        </section>
+
+        <section class="portal-panel" data-panel="history" hidden aria-labelledby="history-heading">
+          <h3 id="history-heading" data-en="Medical history" data-ar="التاريخ الطبي">Medical history</h3>
+          <form class="contact-form portal-form" data-record-form>
+            <label><span data-en="Type" data-ar="النوع">Type</span> <span class="field-required">*</span>
+              <select name="kind" required>
+                <option value="medication" data-en="Medication" data-ar="دواء">Medication</option>
+                <option value="condition" data-en="Condition / diagnosis" data-ar="حالة / تشخيص">Condition / diagnosis</option>
+                <option value="lab_result" data-en="Lab result" data-ar="نتيجة مختبر">Lab result</option>
+                <option value="doctor_visit" data-en="Visit to another doctor" data-ar="زيارة طبيب آخر">Visit to another doctor</option>
+              </select>
+            </label>
+            <label><span data-en="Title" data-ar="العنوان">Title</span> <span class="field-required">*</span><input type="text" name="title" required maxlength="120" data-en-ph="e.g. Metformin 500mg" data-ar-ph="مثال: ميتفورمين ٥٠٠ ملغ" placeholder="e.g. Metformin 500mg"></label>
+            <label><span data-en="Details" data-ar="التفاصيل">Details</span><textarea name="details" maxlength="1000"></textarea></label>
+            <label><span data-en="Started on" data-ar="بدأت في">Started on</span><input type="date" name="started_on"></label>
+            <label><span data-en="Dose / value" data-ar="الجرعة / القيمة">Dose / value</span><input type="text" name="dosage_or_value" maxlength="120"></label>
+            <label><span data-en="Doctor / facility" data-ar="الطبيب / المنشأة">Doctor / facility</span><input type="text" name="recorded_doctor" maxlength="120"></label>
+            <button class="button button-primary" type="submit" data-en="Add record" data-ar="إضافة سجل">Add record</button>
+          </form>
+          <div class="record-lists">
+            <div class="record-group" data-record-group="medication"><h4 data-en="Medications" data-ar="الأدوية">Medications</h4><ul class="record-list" data-record-list="medication"></ul></div>
+            <div class="record-group" data-record-group="condition"><h4 data-en="Conditions" data-ar="الحالات">Conditions</h4><ul class="record-list" data-record-list="condition"></ul></div>
+            <div class="record-group" data-record-group="lab_result"><h4 data-en="Lab results" data-ar="نتائج المختبر">Lab results</h4><ul class="record-list" data-record-list="lab_result"></ul></div>
+            <div class="record-group" data-record-group="doctor_visit"><h4 data-en="Other doctor visits" data-ar="زيارات أطباء آخرين">Other doctor visits</h4><ul class="record-list" data-record-list="doctor_visit"></ul></div>
+          </div>
+        </section>
+
+        <section class="portal-panel" data-panel="documents" hidden aria-labelledby="documents-heading">
+          <h3 id="documents-heading" data-en="Medical documents" data-ar="المستندات الطبية">Medical documents</h3>
+          <p data-en="Upload reports, lab results and scans (PDF, JPEG, PNG or WebP, up to 8 MB). Only you and doctors you share with can open them." data-ar="ارفع التقارير ونتائج المختبر والأشعة (PDF أو JPEG أو PNG أو WebP، حتى ٨ ميغابايت). أنت فقط والأطباء الذين تشارك معهم يمكنهم فتحها.">Upload reports, lab results and scans (PDF, JPEG, PNG or WebP, up to 8 MB). Only you and doctors you share with can open them.</p>
+          <form class="contact-form portal-form" data-document-form>
+            <label><span data-en="Choose file" data-ar="اختر ملفاً">Choose file</span> <span class="field-required">*</span><input type="file" name="document" accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/jpeg,image/png,image/webp" required></label>
+            <label><span data-en="Label (optional)" data-ar="تسمية (اختياري)">Label (optional)</span><input type="text" name="label" maxlength="120" data-en-ph="e.g. Chest X-ray, March 2026" data-ar-ph="مثال: أشعة صدر، مارس ٢٠٢٦" placeholder="e.g. Chest X-ray, March 2026"></label>
+            <button class="button button-primary" type="submit" data-en="Upload document" data-ar="رفع مستند">Upload document</button>
+          </form>
+          <ul class="document-list" data-document-list></ul>
+        </section>
+
+        <section class="portal-panel" data-panel="sharing" hidden aria-labelledby="sharing-heading">
+          <h3 id="sharing-heading" data-en="Share my record" data-ar="مشاركة سجلي">Share my record</h3>
+          <p data-en="Enter a doctor's medical registration number to grant them view access. Doctors must be verified by the clinic first. You can revoke access at any time." data-ar="أدخل رقم الترخيص الطبي للطبيب لمنحه صلاحية العرض. يجب أن يكون الأطباء معتمدين من العيادة أولاً. يمكنك إلغاء الوصول في أي وقت.">Enter a doctor's medical registration number to grant them view access. Doctors must be verified by the clinic first. You can revoke access at any time.</p>
+          <form class="contact-form portal-form" data-share-form>
+            <label><span data-en="Doctor's registration number" data-ar="رقم ترخيص الطبيب">Doctor's registration number</span> <span class="field-required">*</span><input type="text" name="registration" required maxlength="40"></label>
+            <button class="button button-primary" type="submit" data-en="Look up &amp; share" data-ar="بحث ومشاركة">Look up &amp; share</button>
+          </form>
+          <div class="share-lookup" data-share-lookup hidden>
+            <div class="info-card">
+              <h4 data-doctor-lookup-name></h4>
+              <p><span data-doctor-lookup-specialty></span> — <span data-doctor-lookup-clinic></span></p>
+              <button class="button button-primary" type="button" data-confirm-share data-en="Grant access" data-ar="منح الوصول">Grant access</button>
+            </div>
+          </div>
+          <h4 data-en="Doctors with access" data-ar="أطباء لديهم وصول">Doctors with access</h4>
+          <ul class="share-list" data-share-list></ul>
+        </section>
+
+        <section class="portal-panel" data-panel="appointments" hidden aria-labelledby="appointments-heading">
+          <h3 id="appointments-heading" data-en="Book an appointment" data-ar="حجز موعد">Book an appointment</h3>
+          <form class="contact-form portal-form" data-appointment-form>
+            <label><span data-en="Service" data-ar="الخدمة">Service</span> <span class="field-required">*</span>
+              <select name="service" required data-appointment-service></select>
+            </label>
+            <label><span data-en="Preferred date" data-ar="التاريخ المفضل">Preferred date</span> <span class="field-required">*</span><input type="date" name="preferred_date" required></label>
+            <label><span data-en="Preferred time" data-ar="الوقت المفضل">Preferred time</span> <span class="field-required">*</span><input type="time" name="preferred_time" required></label>
+            <label class="field-wide"><span data-en="Notes (optional)" data-ar="ملاحظات (اختياري)">Notes (optional)</span><textarea name="notes" maxlength="500"></textarea></label>
+            <button class="button button-primary" type="submit" data-en="Request appointment" data-ar="طلب موعد">Request appointment</button>
+          </form>
+          <h4 data-en="My appointments" data-ar="مواعيدي">My appointments</h4>
+          <ul class="appointment-list" data-appointment-list></ul>
+        </section>
+
+        <section class="portal-panel" data-panel="orders" hidden aria-labelledby="orders-heading">
+          <h3 id="orders-heading" data-en="My orders" data-ar="طلباتي">My orders</h3>
+          <p data-en="Orders placed from the shop while signed in appear here with their payment status." data-ar="الطلبات المقدمة من المتجر أثناء تسجيل الدخول تظهر هنا مع حالة الدفع.">Orders placed from the shop while signed in appear here with their payment status.</p>
+          <ul class="order-list" data-order-list></ul>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom"><p>© <span data-year></span> Dr. [Name]. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p></div>
+    </div>
+  </footer>
+  <script src="js/vendor/supabase.js" defer></script>
+  <script src="js/supabase-config.js" defer></script>
+  <script src="js/portal.js" defer></script>
+</body>
+</html>
